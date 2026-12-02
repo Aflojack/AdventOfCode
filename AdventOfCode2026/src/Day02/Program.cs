@@ -6,3 +6,4 @@ var pathPattern = "pattern.txt";
 var inputPattern = File.ReadAllLines(pathPattern)[0];
 
 Console.WriteLine(FulminatingFarmlandSolution.FirstPart(inputPattern, inputProgram));
+Console.WriteLine(FulminatingFarmlandSolution.SecondPart(inputPattern, inputProgram));
